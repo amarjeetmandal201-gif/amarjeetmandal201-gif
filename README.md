@@ -1,4 +1,4 @@
-# Hi, I'm @amarjeetmandal201-gif 👋
+# Hi, I'm @suretakumari-gif 👋
 
 Welcome to my GitHub profile! This is where I share projects, experiments, and things I'm learning.
 
