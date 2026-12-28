@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm @amarjeetmandal201-gif 👋
 
-<!--
-**amarjeetmandal201-gif/amarjeetmandal201-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! This is where I share projects, experiments, and things I'm learning.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on: *Add a project you're working on*
+- 🌱 Currently learning: *Add a language or skill*
+- 🤝 Open to: *Add collaboration interests*
+- 📫 Contact: *Add a preferred contact link*
+
+## Featured projects
+
+*Pin your favorite repositories on your GitHub profile to feature them here.*
